@@ -10,7 +10,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
-model: gpt-5.4
+model: router/economy
 network:
   allowed:
     - github.blog
