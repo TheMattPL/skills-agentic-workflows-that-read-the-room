@@ -14,6 +14,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -35,7 +36,8 @@ Update `site/content/github-info.md` with useful, practical information about re
 1. Read `notes/mona-notes.md` and follow Mona's editorial guidance.
 2. Fetch `https://github.blog/latest/`.
 3. Fetch `https://github.blog/changelog/`.
-4. Use only information supported by those sources and mention the source for each update.
+4. Fetch `https://awesome-copilot.github.com/workflows/`.
+5. Use only information supported by those sources and mention the source for each update.
 
 ## Update instructions
 
